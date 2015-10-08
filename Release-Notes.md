@@ -1,5 +1,6 @@
-### Version 1.2.0, TBD
+### Version 2.0.0, Oct 8
 * Email Notifier and JIRA Connector are now separate utilities
+* Open sourced.
 
 ### Version 1.1.1, Oct 5, 2015
 * In native JIRA integration mode, SMTP details are no longer required in config
