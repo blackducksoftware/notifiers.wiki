@@ -1,4 +1,4 @@
-### Version 2.0.0, Oct 8
+### Version 2.0.0, Oct 8, 2015
 * Email Notifier and JIRA Connector are now separate utilities
 * Open sourced.
 
