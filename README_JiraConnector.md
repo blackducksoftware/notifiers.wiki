@@ -74,7 +74,7 @@ protex.password=
 # Specify what conditions should trigger a JIRA update
 email.trigger.rules=PENDING,CONFLICTS,NON_APPROVED
 
-# URL for your JIRA server
+# URL for your JIRA server; Make sure there is NO trailing / character
 jira.url=
 # JIRA user with access to all the projects you are interested in
 # This user must have "Edit Issue" permission for the JIRA project.
@@ -114,3 +114,5 @@ JIRA Integration Troubleshooting Tips:
    whether a user had Edit Issue permission for the project. In a typically-configured JIRA system, one way to
    give the user Edit Issue permission is to add the user to the jira-developers group.
    
+- The log message "Update description failed, client response status: 404; reason: Not Found
+Full message: <?xml version="1.0" encoding="UTF-8" standalone="yes"?><status><status-code>404</status-code><message>null for uri: http://bds00882.bds-ad.lc:8080//rest/api/2/issue/JC-1</message></status>" may indicate that the value of the configuration file property jira.url is either invalid, or includes a trailing "/" character.
