@@ -99,8 +99,8 @@ jira.combined.ticket=true
 notifier.dry.run=false
 ```
 
-JIRA Integration Troubleshooting Tips:
-======================================
+## JIRA Integration Troubleshooting Tips:
+
 - Using a browser, log into JIRA as the user specified in the jira.admin.name property, and attempt to perform
   the operations that the utility performs: 1. Create an issue on the JIRA project named on the utility
   command line. 2. Edit the description of that issue. It must be possible for that user to perform
@@ -116,3 +116,7 @@ JIRA Integration Troubleshooting Tips:
    
 - The log message "Update description failed, client response status: 404; reason: Not Found
 Full message: <?xml version="1.0" encoding="UTF-8" standalone="yes"?><status><status-code>404</status-code><message>null for uri: http://bds00882.bds-ad.lc:8080//rest/api/2/issue/JC-1</message></status>" may indicate that the value of the configuration file property jira.url is either invalid, or includes a trailing "/" character.
+
+## Known Issues
+
+* In some cases, Pending IDs are not detected in the Protex project, causing the Pending ID trigger rule to fail to trigger when it should. The cause of this is not yet understood.
