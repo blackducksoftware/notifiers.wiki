@@ -49,3 +49,8 @@ We  recommend using 'JEditor Rich HTML Mail Handler (create or comment)' add-on 
 the formatting and HTML of the email to make the ticket more readable.  
 
 See:  https://confluence.atlassian.com/display/JIRA/Creating+Issues+and+Comments+from+Email
+
+
+## Known Issues
+
+* In some cases, Pending IDs are not detected in the Protex project, causing the Pending ID trigger rule to fail to trigger when it should. The cause of this is not yet understood.
